@@ -3,7 +3,7 @@
 **IT managers and buyers can't easily tell whether a machine is worth its price. This project estimates a laptop's fair price from its specs, flags quotes as good deal / fair / overpriced, and sorts machines into hardware tiers.**
 
 🔗 **Live app:** https://laptop-price-engine-krfj5yw9e4r4xsbwgqqqxf.streamlit.app/  
-📸 **Screenshot:** see `assets/app.png` (add yours)
+📸 **Screenshot:** see ![App screenshot](assets/app.png)
 
 _The app opens in English; Arabic (right-to-left) is available from the sidebar. Prices are shown in EGP at an adjustable, approximate exchange rate._
 
